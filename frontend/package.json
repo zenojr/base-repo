@@ -13,6 +13,7 @@
     "@angular/compiler": "~20.1.0",
     "@angular/core": "~20.1.0",
     "@angular/forms": "~20.1.0",
+    "@angular/material": "^20.2.0",
     "@angular/platform-browser": "~20.1.0",
     "@angular/platform-browser-dynamic": "~20.1.0",
     "@angular/platform-server": "~20.1.0",
@@ -30,7 +31,7 @@
     "@angular/compiler-cli": "~20.1.0",
     "@angular/language-service": "~20.1.0",
     "@eslint/js": "^9.8.0",
-    "@nx/angular": "21.4.1",
+    "@nx/angular": "^21.4.1",
     "@nx/devkit": "21.4.1",
     "@nx/eslint": "21.4.1",
     "@nx/eslint-plugin": "21.4.1",
@@ -65,7 +66,5 @@
     "typescript": "~5.8.2",
     "typescript-eslint": "^8.29.0"
   },
-  "nx": {
-    "includedScripts": []
-  }
+  "nx": {}
 }
